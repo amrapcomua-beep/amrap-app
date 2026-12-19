@@ -1,4 +1,4 @@
-html_content = r'''<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="uk">
 <head>
   <meta charset="UTF-8">
@@ -1182,7 +1182,7 @@ html_content = r'''<!DOCTYPE html>
 
       <div class="event-card">
         <div class="event-card-top">
-          <h3 class="event-card-title">Комплекс №3 • Engine & Gymnastics</h3>
+          <h3 class="event-card-title">Комплекс №3 • Engine &amp; Gymnastics</h3>
           <span class="event-badge">На час</span>
         </div>
         <p class="event-card-desc">Тест на витривалість та гімнастичну базу. Здавати комплекси можна по черзі або всі три одразу у вкладці «Результат».</p>
@@ -1338,7 +1338,7 @@ html_content = r'''<!DOCTYPE html>
             <!-- EV 3 -->
             <div class="event-box" id="boxEv3">
               <div class="event-box-header">
-                <span class="event-box-title">Комплекс №3 • Engine & Gymnastics</span>
+                <span class="event-box-title">Комплекс №3 • Engine &amp; Gymnastics</span>
                 <span class="event-box-badge" id="badgeEv3">Очікує результат</span>
               </div>
               <div class="event-box-note" id="noteEv3"></div>
@@ -1499,7 +1499,7 @@ html_content = r'''<!DOCTYPE html>
     <div class="proof-box">
       <div class="proof-header">
         <div class="proof-title" id="proofTitle">Підтвердження</div>
-        <button class="proof-close" id="proofCloseBtn" type="button">×</button>
+        <button class="proof-close" id="proofCloseBtn" type="button">&times;</button>
       </div>
       <div class="proof-body" id="proofBody"></div>
     </div>
@@ -1830,7 +1830,7 @@ html_content = r'''<!DOCTYPE html>
     }
 
     function escapeHtml(str) {
-      return String(str || '').replace(/[&<>"']/g, m => ({ '&':'&','<':'<','>':'>','"':'"',"'":''' }[m]));
+      return String(str || '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
     }
 
     function renderLbItems() {
@@ -2413,7 +2413,7 @@ html_content = r'''<!DOCTYPE html>
             updatePhoneVisualState(false);
             statusMsg.textContent = `✓ Готово! Результат для ${participantName} збережено в таблиці.`;
             statusMsg.className = 'status-msg success';
-            lbCache = {}; // Очистити кеш лідерборду, щоб одразу підтягнути свіжі дані
+            lbCache = {};
           } else {
             throw new Error(result.message || 'Помилка сервера');
           }
@@ -2435,9 +2435,3 @@ html_content = r'''<!DOCTYPE html>
   </script>
 </body>
 </html>
-'''
-
-with open('index.html', 'w', encoding='utf-8') as f:
-    f.write(html_content)
-
-print(f"Saved index.html successfully ({len(html_content)} bytes)")
