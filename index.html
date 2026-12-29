@@ -1790,7 +1790,7 @@
 
             <div class="event-box" id="boxEv3">
               <div class="event-box-header">
-                <span class="event-box-title">Комплекс №3 • Engine &amp; Gymnastics</span>
+                <span class="event-box-title">Комплекс №3 • Engine & Gymnastics</span>
                 <span class="event-box-badge" id="badgeEv3">Очікує результат</span>
               </div>
               <div class="event-box-note" id="noteEv3"></div>
@@ -1952,7 +1952,7 @@
       <div class="sheet-handle"></div>
       <div class="sheet-header">
         <h3 class="sheet-title" id="sheetTitle">CrossFit League</h3>
-        <button class="sheet-close" id="sheetCloseBtn" type="button" aria-label="Закрити">&times;</button>
+        <button class="sheet-close" id="sheetCloseBtn" type="button" aria-label="Закрити">×</button>
       </div>
       <div id="sheetContent"></div>
     </div>
@@ -1963,7 +1963,7 @@
     <div class="proof-box">
       <div class="proof-header">
         <div class="proof-title" id="proofTitle">Підтвердження</div>
-        <button class="proof-close" id="proofCloseBtn" type="button">&times;</button>
+        <button class="proof-close" id="proofCloseBtn" type="button">×</button>
       </div>
       <div class="proof-body" id="proofBody"></div>
     </div>
@@ -2122,7 +2122,7 @@
               <h4 class="sheet-item-title">Комплекс №1 • 1RM Bench Press</h4>
               <span class="event-badge">Вага / Повтори</span>
             </div>
-            <p class="sheet-item-desc">Максимальний результат у жимі лежачи (1RM) за стандартами твоєї категорії (Beginner / Scaled / Intermediate / RX).</p>
+            <p class="sheet-item-desc">Максимальний результат у жимі лежачи (1RM) за стандартами твоєї категорії (Beginner / Scaled / Intermediate / RX / Military).</p>
           </div>
           <div class="sheet-item">
             <div class="sheet-item-top">
@@ -2133,7 +2133,7 @@
           </div>
           <div class="sheet-item">
             <div class="sheet-item-top">
-              <h4 class="sheet-item-title">Комплекс №3 • Engine &amp; Gymnastics</h4>
+              <h4 class="sheet-item-title">Комплекс №3 • Engine & Gymnastics</h4>
               <span class="event-badge">На час</span>
             </div>
             <p class="sheet-item-desc">Тест на витривалість та гімнастичну базу. Здавати можна по черзі або всі три одразу.</p>
@@ -2234,7 +2234,9 @@
       { id: 'intermediate-m', label: 'Interm. (M)' },
       { id: 'intermediate-w', label: 'Interm. (W)' },
       { id: 'rx-m', label: 'RX (M)' },
-      { id: 'rx-w', label: 'RX (W)' }
+      { id: 'rx-w', label: 'RX (W)' },
+      { id: 'military-m', label: 'Military (M)' },
+      { id: 'military-w', label: 'Military (W)' }
     ];
 
     const LB_RUN_CATS = [
@@ -2434,7 +2436,7 @@
     }
 
     function escapeHtml(str) {
-      return String(str || '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+      return String(str || '').replace(/[&<>"']/g, m => ({ '&':'&','<':'<','>':'>','"':'"',"'":''' }[m]));
     }
 
     function renderLbItems() {
@@ -2570,7 +2572,9 @@
           { label: 'Intermediate (M)', gid: '1338472816' },
           { label: 'Intermediate (W)', gid: '745814909' },
           { label: 'RX (M)', gid: '1735094604' },
-          { label: 'RX (W)', gid: '1237932010' }
+          { label: 'RX (W)', gid: '1237932010' },
+          { label: 'Military (M)', gid: '1057964967' },
+          { label: 'Military (W)', gid: '1146011036' }
         ],
         run: [
           { label: '1 км (Ч)', gid: '0', km: 1 },
